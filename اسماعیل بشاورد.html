@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>برق صنعتی | برق کشی | PLC | مهندس اسماعیل بشاورد | تابلو برق</title>
+
+    <meta name="description"
+        content="مهندس برق اسماعیل بشاورد، متخصص برق صنعتی، برق ساختمان، برق کشی، برقکار، تعمیر و نگهداری 24 ساعته، تابلو برق صنعتی، PLC، اتوماسیون صنعتی و رفع عیب برق.">
+
+    <meta name="keywords"
+        content="برقکار، برق کار، برق کش، برقکش، برقکشی، برق کشی، برق صنعتی، برق ساختمان، PLC، اتوماسیون صنعتی، تابلو برق صنعتی، تعمیر برق، تعمیرات برق، برقکار 24 ساعته">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Tahoma;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #eef4fb;
+            color: #222;
+            line-height: 1.9;
+        }
+
+        header {
+            background: #072d55;
+            color: white;
+            padding: 18px;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 3px 10px rgba(0,0,0,.2);
+        }
+
+        header h1 {
+            text-align: center;
+            font-size: 20px;
+            font-family: sans-serif;
+        }
+
+        nav {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .hero {
+
+            background: linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+            url("https://maxregan1010-gif.github.io/img/img.png");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+
+            padding: 100px 20px;
+
+            text-align: center;
+
+        }
+
+        .hero h2{
+            font-size:48px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:24px;
+            margin-bottom:35px;
+        }
+
+        .btn{
+
+            display:inline-block;
+            padding:16px 35px;
+            background:#ffc107;
+            color:black;
+            font-size:22px;
+            border-radius:8px;
+            text-decoration:none;
+            font-weight:bold;
+
+        }
+
+        .btn:hover{
+            background:orange;
+        }
+
+        section{
+
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:60px 0;
+
+        }
+
+        h3{
+
+            text-align:center;
+            font-size:36px;
+            color:#0d4f8b;
+            margin-bottom:35px;
+
+        }
+
+        .cards{
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+
+        }
+
+        .card{
+
+            background:white;
+            border-radius:12px;
+            padding:25px;
+            box-shadow:0 5px 15px rgba(0,0,0,.15);
+            transition:.3s;
+
+        }
+
+        .card:hover{
+
+            transform:translateY(-8px);
+
+        }
+
+        .card h4{
+
+            color:#0d4f8b;
+            margin-bottom:15px;
+
+        }
+
+        ul{
+
+            padding-right:20px;
+
+        }
+
+        li{
+
+            margin:8px 0;
+
+        }
+
+        .about{
+
+            background:white;
+            padding:40px;
+            border-radius:12px;
+            box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+        }
+
+        .phone{
+
+            background:#00b140;
+            color:white;
+            font-size:30px;
+            text-align:center;
+            padding:25px;
+            border-radius:12px;
+            margin-top:40px;
+
+        }
+
+        .phone a{
+
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+
+        }
+
+        .copy{
+
+            margin-top:15px;
+            background:white;
+            color:#00b140;
+            border:none;
+            padding:12px 25px;
+            font-size:18px;
+            border-radius:8px;
+            cursor:pointer;
+
+        }
+
+        footer{
+
+            background:#072d55;
+            color:white;
+            text-align:center;
+            padding:35px;
+            margin-top:50px;
+
+        }
+
+        .float{
+
+            position:fixed;
+            bottom:20px;
+            left:20px;
+
+            background:#00b140;
+
+            color:white;
+
+            width:70px;
+            height:70px;
+
+            border-radius:50%;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            text-decoration:none;
+
+            font-size:30px;
+
+            box-shadow:0 0 20px rgba(0,0,0,.3);
+
+        }
+
+        .float2{
+
+            position:fixed;
+            bottom:20px;
+            right:20px;
+
+            background:#00b140;
+
+            color:white;
+
+            width:70px;
+            height:70px;
+
+            border-radius:50%;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            text-decoration:none;
+
+            font-size:30px;
+
+            box-shadow:0 0 20px rgba(0,0,0,.3);
+
+        }
+        .cal{
+            text-align: center;
+            color: #ffc107;
+            font-size: 26px;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+
+<header class="cal">
+
+<a class="cal" href="tel:09120213922">09120213922📞</a>
+
+</header>
+
+<div class="hero">
+
+<h2>متخصص برق صنعتی و اتوماسیون صنعتی</h2>
+
+<p>
+
+برق کشی | تابلو برق | PLC | تعمیر و نگهداری ۲۴ ساعته
+
+</p>
+
+<a class="btn" href="tel:09120213922">
+
+📞 تماس
+
+</a>
+
+</div>
+
+<section>
+
+<h3>خدمات ما</h3>
+
+<div class="cards">
+
+<div class="card">
+
+<h4>⚡ برق صنعتی</h4>
+
+<ul>
+
+<li>اجرای کامل برق کارخانه</li>
+
+<li>رفع عیب تجهیزات صنعتی</li>
+
+<li>کابل کشی صنعتی</li>
+
+<li>نصب تجهیزات برقی</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h4>🤖 اتوماسیون صنعتی</h4>
+
+<ul>
+
+<li>برنامه نویسی PLC</li>
+
+<li>عیب یابی PLC</li>
+
+<li>راه اندازی اینورتر</li>
+
+<li>کنترل صنعتی</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h4>🔧 تابلو برق</h4>
+
+<ul>
+
+<li>طراحی تابلو برق صنعتی</li>
+
+<li>مونتاژ تابلو برق</li>
+
+<li>تعمیر تابلو برق</li>
+
+<li>تست و راه اندازی</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h3>درباره مهندس اسماعیل بشاورد</h3>
+
+<div class="about">
+
+مهندس برق <b>اسماعیل بشاورد</b> با <b>بیش از بیست سال تجربه</b> در زمینه اجرای پروژه‌های برق صنعتی، برق ساختمان، برق کشی، طراحی و ساخت تابلو برق صنعتی، برنامه نویسی PLC، اتوماسیون صنعتی، تعمیر و نگهداری تجهیزات برقی، رفع عیب ماشین آلات صنعتی، نصب تجهیزات برقی و خدمات برقکار سیار و تعمیر و نگهداری ۲۴ ساعته آماده ارائه خدمات به کارخانجات، شرکت‌ها، واحدهای صنعتی، اداری و مسکونی می‌باشد.
+
+<br><br>
+
+در صورت نیاز به یک <b>متخصص</b> حرفه‌ای برای اجرای پروژه یا رفع خرابی برق و... کافی است با ما تماس بگیرید.
+
+</div>
+
+<div class="phone">
+
+📞 شماره تماس
+
+<br><br>
+
+<a id="phone" href="tel:09120213922">
+
+09120213922
+
+</a>
+
+<br>
+
+<button class="copy" onclick="copyPhone()">
+
+ کپی شماره تلفن
+
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>مهندس برق اسماعیل بشاورد</h2>
+
+<br>
+
+برق صنعتی | برق ساختمان | برق کشی | برقکار | تعمیرات برق | PLC | تابلو برق صنعتی | اتوماسیون صنعتی
+
+<br><br>
+
+تمامی حقوق محفوظ است © 2026
+
+</footer>
+
+<a class="float" href="tel:09120213922">
+
+☎
+
+</a>
+
+<a class="float2" href="#">
+
+⬆️
+
+</a>
+
+<script>
+
+function copyPhone(){
+
+navigator.clipboard.writeText("09120213922");
+
+alert("شماره تلفن کپی شد.");
+
+}
+
+</script>
+
+</body>
+
+</html>
